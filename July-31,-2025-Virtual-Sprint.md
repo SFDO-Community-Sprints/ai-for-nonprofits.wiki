@@ -49,20 +49,20 @@ Getting Started with AI: 3 Easy Wins for Nonprofits
 
 ## Contributors
 
-Full Name            | Team Role     | Github Username                                    | Working Group? 
-------------         | ------------- | -------------                                      |-------------   
+Full Name            | Team Role     | Working Group? 
+------------         | ------------- |-------------   
 Jana Walker | Group Leader
 Katie Loescher | Group Leader
-Suzie Campbell       | Contributer   |                                                    | Automate Donor Communications
-Nate Rusch   | Contributer   |                                                    | Automate Donor Communications
-Leah Meyers | Contributer | | Summarize Grant Guidlines
-Lou Bialon-Crane | Contributer | | Summarize Grant Guidlines
-Anthony Latunski | Contributer | | Social Media for Nonprofits
-Piyusha Pilania | Contributer | | Social Media for Nonprofits
-Aaron Gunning | Contributer | | Agentforce Features
-Joe Brownstein | Contributer | | Agentforce Features
-Shreyas Vijayasarathy | Contributer | | Agentforce Features
-Tania Ortiz-Ashby | Contributer |
+Suzie Campbell       | Contributor   | Automate Donor Communications
+Nate Rusch   | Contributor   | Automate Donor Communications
+Leah Meyers | Contributor | Summarize Grant Guidlines
+Lou Bialon-Crane | Contributor  | Summarize Grant Guidlines
+Anthony Latunski | Contributor  | Social Media for Nonprofits
+Piyusha Pilania | Contributor  | Social Media for Nonprofits
+Aaron Gunning | Contributor  | Agentforce Features
+Joe Brownstein | Contributor  | Agentforce Features
+Shreyas Vijayasarathy | Contributor  | Agentforce Features
+Tania Ortiz-Ashby | Contributor |
 
 ## Future Contributions 
 1. Update GitHub Repository with Virtual Sprint participants and Results
