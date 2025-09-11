@@ -1,88 +1,71 @@
-<h1>Welcome to the <em>AI for Nonprofits</em> Wiki</h1>
-<h2>Virtual Sprint (July 31)</h2>
-<h3>Project Team &amp; Accomplishments</h3>
-<p>We documented <strong>step-by-step guides</strong> (including a guided video tutorial) on:</p>
-<ul>
-<li>
-<p><strong>3 Easy Wins for nonprofits</strong> looking to introduce AI with a low barrier to entry</p>
-</li>
-<li>
-<p><strong>3 Quick-to-implement Agentforce AI features</strong></p>
-</li>
-</ul>
-<hr>
-<h2>Getting Started with AI: 3 Easy Wins for Nonprofits</h2>
-<h3>1. Automate Donor Communications</h3>
-<p><strong>Tools:</strong> ChatGPT, Mailchimp AI, Constant Contact</p>
-<ul>
-<li>
-<p>Generate thank-you emails, donor updates, and fundraising appeals</p>
-</li>
-<li>
-<p>Personalize messages without starting from scratch</p>
-</li>
-<li>
-<p>Maintain consistency and build stronger relationships</p>
-</li>
-</ul>
-<p><strong>How to start:</strong><br>
-Use ChatGPT to draft an email → Paste into your email tool → Send &amp; track</p>
-<hr>
-<h3>2. Summarize Grant Guidelines or Reports</h3>
-<p><strong>Tools:</strong> ChatGPT, Claude.ai, Microsoft Copilot</p>
-<ul>
-<li>
-<p>Break down long documents (like RFPs or research reports) into bullet points</p>
-</li>
-<li>
-<p>Quickly identify deadlines, priorities, and required materials</p>
-</li>
-<li>
-<p>Save time for busy program &amp; development staff</p>
-</li>
-</ul>
-<p><strong>How to start:</strong><br>
-Paste text into a chatbot and ask: <em>“Summarize the key requirements and deadlines.”</em></p>
-<hr>
-<h3>3. Boost Social Media Content Creation</h3>
-<p><strong>Tools:</strong> Canva (Magic Write), ChatGPT, Buffer with AI</p>
-<ul>
-<li>
-<p>Generate post ideas, captions, hashtags, and image text</p>
-</li>
-<li>
-<p>Stay consistent—even without a full-time comms person</p>
-</li>
-<li>
-<p>Create mission-aligned content in minutes</p>
-</li>
-</ul>
-<p><strong>How to start:</strong><br>
-Use Canva’s Magic Write to brainstorm posts or ChatGPT for weekly content calendars</p>
-<hr>
-<h2>Quick Start Agentforce Features</h2>
+# Virtual Sprint (July 31): 
+## Project Team & Accomplishments
+Document step-by-step guides(including a guided video tutorial on 3 easy wins for nonprofits who want to introduce AI at their organizations as a low barrier entry point to the world of AI as well as 3 easy to implement specific Agentforce AI features
 
-Use Case | Feature | Why It Helps | Quick Win | Setup Time
--- | -- | -- | -- | --
-Donor Inquiries | Einstein Case Classification | Auto-fills donation type, program, urgency | Faster donor support | ~30 min (with data)
-Volunteer Issues | Pre-Built Macros + Quick Actions | One-click replies for schedules, signups, FAQs | Reduces response time | ~15 min (no coding)
-Program Help | Next Best Action (NBA) | Tailored recommendations for eligibility/services | Smarter staff decisions | 1–2 hrs (point-and-click)
+Getting Started with AI: 3 Easy Wins for Nonprofits
+
+* 1. Automate Donor Communications - Sprint Overview
+        * Tools: ChatGPT, Mailchimp AI, Constant Contact
+        * Generate thank-you emails, donor updates, and fundraising appeals
+        * Personalize messages without starting from scratch
+        * Maintain consistency and build stronger relationships
+        * How to start:
+             Use ChatGPT to draft an email → Paste into your email tool → Send & track!
+* 2. Summarize Grant Guidelines or Reports - Sprint Overview
+        * Tools: ChatGPT, Claude.ai, Microsoft Copilot
+        * Break down long documents (like grant RFPs or research reports) into bullet points
+        * Quickly identify key deadlines, priorities, and required materials
+        * Great for busy program and development staff
+        * How to start:
+             Paste text into a chatbot and ask:
+             "Summarize the key requirements and deadlines."
+* 3. Boost Social Media Content Creation Guidelines
+        * Tools: Canva (Magic Write), ChatGPT, Buffer with AI
+        * Generate post ideas, captions, hashtags, and image text
+        * Stay consistent—even without a full-time comms person
+        * Create mission-aligned content in minutes
+        * How to start:
+             Use Canva’s Magic Write to brainstorm posts or ChatGPT for weekly content calendars.
+* 4. Quick Start Agentforce Features
+      1. Donor Inquiries
+            * Donors may ask about donations, receipts, recognition, or campaigns.
+            * Recommended Feature: Einstein Case Classification
+            * Why: Automatically predicts and fills fields like Donation Type, Program Area, or Urgency to route and resolve donor questions faster.
+            * Quick Win: Helps new agents classify cases accurately without manual work.
+            * Setup Time: ~30 minutes with historical data
+     2. Volunteer Issues
+            * Volunteers may ask about shifts, schedules, registration, or feedback.
+            * Recommended Feature: Pre-Built Macros + Quick Actions
+            * Why: Let agents send common replies like "Here’s your volunteer schedule" or "Here’s how to sign up" in one click.
+            * Quick Win: Reduces response time and ensures consistent answers for common volunteer requests.
+            * Setup Time: ~15 minutes no coding required
+     3. Program Help
+            * Constituents request help with eligibility, services, events, or accessing resources.
+            * Recommended Feature: Next Best Action (NBA)
+            * Why: Suggests tailored actions e.g., "Refer to local chapter" or "Enroll in this service") based on program eligibility or case details.
+            * Quick Win: Helps staff make better decisions in complex program scenarios.
+            * Setup Time: 1–2 hours using Strategy Builder - point-and-click
 
 
-<hr>
-<h2>Future Contributions</h2>
-<ul>
-<li>
-<p>Update GitHub repo with Virtual Sprint participants &amp; results</p>
-</li>
-<li>
-<p>Create video demos (e.g., Social Media Content Creation)</p>
-</li>
-<li>
-<p>Build an unmanaged package demo: OpenAI → Salesforce org (with instructions + video)</p>
-</li>
-<li>
-<p>Expand <strong>Quick Start Agentforce Features</strong></p>
-</li>
-</ul>
-<hr>
+## Contributors
+
+Full Name            | Team Role     | Github Username                                    | Working Group? 
+------------         | ------------- | -------------                                      |-------------   
+Jana Walker | Group Leader
+Katie Loescher | Group Leader
+Suzie Campbell       | Contributer   |                                                    | Automate Donor Communications
+Nate Rusch   | Contributer   |                                                    | Automate Donor Communications
+Leah Meyers | Contributer | | Summarize Grant Guidlines
+Lou Bialon-Crane | Contributer | | Summarize Grant Guidlines
+Anthony Latunski | Contributer | | Social Media for Nonprofits
+Piyusha Pilania | Contributer | | Social Media for Nonprofits
+Aaron Gunning | Contributer | | Agentforce Features
+Joe Brownstein | Contributer | | Agentforce Features
+Shreyas Vijayasarathy | Contributer | | Agentforce Features
+Tania Ortiz-Ashby | Contributer |
+
+## Future Contributions 
+1. Update GitHub Repository with Virtual Sprint participants and Results
+2. Create Video demos on Social Media Content Creation and other Virtual Sprint projects
+3. Create an unmanaged package demo Open AI connection to org, instructions and demo video
+4. Quick Start Agentforce Features
