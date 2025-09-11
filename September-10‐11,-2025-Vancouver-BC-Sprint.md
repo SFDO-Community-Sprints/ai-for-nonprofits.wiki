@@ -22,7 +22,7 @@ Lauren James | Contributor | Social Media Content Creation
 Akhil Thanneru  | Contributor | OpenAI x Salesforce
 Nitocris Perez | Contributor | Social Media Content Creation
 Jorge Rodriguez | Contributor | Quick Start Agentforce (Stewardship Event Assistant Agent) 
-Prabhjot Gadri | Contributor |
+Prabhjot Gadri | Contributor | Quick Start Agentforce (Stewardship Event Assistant Agent)
 Laurinda Kok | Contributor | Social Media Content Creation
 
 
