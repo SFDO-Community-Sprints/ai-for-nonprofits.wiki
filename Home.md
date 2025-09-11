@@ -60,7 +60,7 @@ Paste text into a chatbot and ask: <em>“Summarize the key requirements and dea
 <p><strong>How to start:</strong><br>
 Use Canva’s Magic Write to brainstorm posts or ChatGPT for weekly content calendars</p>
 <hr>
-<h2>⚡ Quick Start Agentforce Features</h2>
+<h2>Quick Start Agentforce Features</h2>
 
 Use Case | Feature | Why It Helps | Quick Win | Setup Time
 -- | -- | -- | -- | --
