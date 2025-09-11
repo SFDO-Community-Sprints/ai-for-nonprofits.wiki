@@ -1,4 +1,4 @@
-<img width="1170" height="360" alt="NEW AI for Nonprofits Banner" src="https://github.com/user-attachments/assets/cb933efd-70cf-41a6-b64f-547812d121c8" />
+<img width="1000" height="360" alt="NEW AI for Nonprofits Banner" src="https://github.com/user-attachments/assets/cb933efd-70cf-41a6-b64f-547812d121c8" />
 
 # Project Name
 AI for Nonprofits
