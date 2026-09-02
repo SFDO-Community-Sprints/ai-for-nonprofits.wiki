@@ -8,6 +8,9 @@ This Salesforce and Slack agent is responsible for generating a summary of a don
 ### Project 2: Donor Snapshot Agent (NPSP edition)
 Document how to translate the Agentforce Nonprofit version into a NPSP environment. 
 
+### Project 3: Headless360
+Documentation of what Headless360 is and building of Claude Skills. 
+
 ## Contributors:
 | Full Name | Team Role | Working Group |
 |----------|-----------|---------------|
