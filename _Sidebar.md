@@ -4,4 +4,4 @@
 - [03 - December 11-12 Agentforce Sprint](03-%E2%80%90-December-11%E2%80%9012-Agentforce-Sprint)
 - [04 - August 11-12 Virtual Sprint](04-%E2%80%90-August-11%E2%80%9012-Virutal-Sprint)
   - [Headless360 FAQ](Headless360-FAQ)
-  - [Headless360 Post-Sprint Summary](Headless360-Post-Sprint-Summary)
+  - [Headless360 Post-Sprint Summary](Headless360-Post%E2%80%90Sprint-Summary)
