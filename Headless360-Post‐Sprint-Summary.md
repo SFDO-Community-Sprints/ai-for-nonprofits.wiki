@@ -19,7 +19,7 @@ The August 2026 virtual sprint produced everything needed to demo Salesforce Hea
 | Test data | Eight CSV files: contacts, accounts, account-contact relationships, matching gift affiliations, group memberships, household members, gift transactions, activities | Test Data folder |
 | Connection video | Connecting Claude Salesforce | Videos folder |
 | Project overview | Beginner-friendly explainer of the project | Headless 360 Demystified Project Overview doc |
-| Headless FAQ | Basics, skills, setup and troubleshooting questions | Headless360 FAQ doc |
+| Headless FAQ | Basics, skills, setup and troubleshooting questions | [Headless360 FAQ doc](https://github.com/SFDO-Community-Sprints/ai-for-nonprofits/wiki/Headless360-FAQ) |
 
 ## Slack and the new Salesforce plug-in
 
