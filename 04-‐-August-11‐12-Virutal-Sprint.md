@@ -47,7 +47,7 @@ Work was done to take the subagents and actions built for the Clarity agent in N
 
 As with the NPC version, future work has been halted in an effort to focus on the Claude agent skills.  Detailed field mapping and draft structure can be accessed through the [Google Doc](https://docs.google.com/document/d/1E2NgDfYLbJro90Iktacoy_BfjiMyfwT2Qe2NFY5gBco/edit?usp=sharing) (may require login access). 
 
-### Project 3: Headless360
+### Project 3: [Headless360](https://github.com/SFDO-Community-Sprints/ai-for-nonprofits/wiki/Headless360-Post%E2%80%90Sprint-Summary)
 Documentation of what Headless360 is and building of Claude Skills. 
 
 ## Contributors:
